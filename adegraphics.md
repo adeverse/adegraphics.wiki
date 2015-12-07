@@ -179,11 +179,9 @@ object (see the [Parameters in `g.args`](#gargs) section).
 
 
 <br>
-<div style="text-align:center">
 <a name="gargsVSclass"></a>
 <span style="color:blue">Figure 2: Specific arguments in each object class</span>
 ![plot of chunk fig-gargsVSclass](figure/fig-gargsVSclass-1.png) 
-</div>
 <br>
 
 
