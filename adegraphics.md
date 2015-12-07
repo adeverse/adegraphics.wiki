@@ -72,38 +72,38 @@ functions, their corresponding classes and a short description. The
 <a name="functionsADEg"></a>
 <span style="color:blue">Table 1: Graphical functions available in `adegraphics`</span>
 
-Function            Class of the returned object    Description
----------           ------------------------------  --------------
-`s1d.barchart`      `C1.barchart`                   1-D plot of a numeric score by bars
-`s1d.curve`         `C1.curve`                      1-D plot of a numeric score linked by curves
-`s1d.density`       `C1.density`                    1-D plot of a numeric score by density curves
-`s1d.dotplot`       `C1.dotplot`                    1-D plot of a numeric score by dots
-`s1d.gauss`         `C1.gauss`                      1-D plot of a numeric score by Gaussian curves
-`s1d.hist`          `C1.hist`                       1-D plot of a numeric score by bars
-`s1d.interval`      `C1.interval`                   1-D plot of the interval between two numeric scores
-`s1d.boxplot`       `S1.boxplot`                    1-D box plot of a numeric score partitioned in classes
-`s1d.class`         `S1.class`                      1-D plot of a numeric score partitioned in classes
-`s1d.distri`        `S1.distri`                     1-D plot of a numeric score by means/tandard deviations computed using an external table of weights
-`s1d.label`         `S1.label`                      1-D plot of a numeric score with labels
-`s1d.match`         `S1.match`                      1-D plot of the matching between two numeric scores
-`s.arrow`           `S2.arrow`                      2-D scatter plot with arrows
-`s.class`           `S2.class`                      2-D scatter plot with a partition in classes
-`s.corcircle`       `S2.corcircle`                  Correlation circle
-`s.density`         `S2.density`                    2-D scatter plot with kernel density estimation
-`s.distri`          `S2.distri`                     2-D scatter plot with means/standard deviations computed using an external table of weights
-`s.image`           `S2.image`                      2-D scatter plot with loess estimation of an additional numeric score
-`s.label`           `S2.label`                      2-D scatter plot with labels
-`s.logo`            `S2.logo`                       2-D scatter plot with logos (pixmap objects)
-`s.match`           `S2.match`                      2-D scatter plot of the matching between two sets of coordinates
-`s.Spatial`         `S2.label`                      Mapping of a `Spatial*` object
-`s.traject`         `S2.traject`                    2-D scatter plot with trajectories
-`s.value`           `S2.value`                      2-D scatter plot with proportional symbols
-`table.image`       `T.image`                       Heat map-like representation with colored cells
-`table.value`       `T.value` or `T.cont`           Heat map-like representation with proportional symbols
-`triangle.class`    `Tr.class`                      Ternary plot with a partition in classes
-`triangle.label`    `Tr.label`                      Ternary plot with labels
-`triangle.match`    `Tr.match`                      Ternary plot of the matching between two sets of coordinates
-`triangle.traject`  `Tr.match`                      Ternary plot with trajectories
+|Function          |  Class of the returned object  |  Description
+|------------------|--------------------------------|----------------
+|`s1d.barchart`    |  `C1.barchart`                 |  1-D plot of a numeric score by bars
+|`s1d.curve`       |  `C1.curve`                    |  1-D plot of a numeric score linked by curves
+|`s1d.density`     |  `C1.density`                  |  1-D plot of a numeric score by density curves
+|`s1d.dotplot`     |  `C1.dotplot`                  |  1-D plot of a numeric score by dots
+|`s1d.gauss`       |  `C1.gauss`                    |  1-D plot of a numeric score by Gaussian curves
+|`s1d.hist`        |  `C1.hist`                     |  1-D plot of a numeric score by bars
+|`s1d.interval`    |  `C1.interval`                 |  1-D plot of the interval between two numeric scores
+|`s1d.boxplot`     |  `S1.boxplot`                  |  1-D box plot of a numeric score partitioned in classes
+|`s1d.class`       |  `S1.class`                    |  1-D plot of a numeric score partitioned in classes
+|`s1d.distri`      |  `S1.distri`                   |  1-D plot of a numeric score by means/tandard deviations computed using an external table of weights
+|`s1d.label`       |  `S1.label`                    |  1-D plot of a numeric score with labels
+|`s1d.match`       |  `S1.match`                    |  1-D plot of the matching between two numeric scores
+|`s.arrow`         |  `S2.arrow`                    |  2-D scatter plot with arrows
+|`s.class`         |  `S2.class`                    |  2-D scatter plot with a partition in classes
+|`s.corcircle`     |  `S2.corcircle`                |  Correlation circle
+|`s.density`       |  `S2.density`                  |  2-D scatter plot with kernel density estimation
+|`s.distri`        |  `S2.distri`                   |  2-D scatter plot with means/standard deviations computed using an external table of weights
+|`s.image`         |  `S2.image`                    |  2-D scatter plot with loess estimation of an additional numeric score
+|`s.label`         |  `S2.label`                    |  2-D scatter plot with labels
+|`s.logo`          |  `S2.logo`                     |  2-D scatter plot with logos (pixmap objects)
+|`s.match`         |  `S2.match`                    |  2-D scatter plot of the matching between two sets of coordinates
+|`s.Spatial`       |  `S2.label`                    |  Mapping of a `Spatial*` object
+|`s.traject`       |  `S2.traject`                  |  2-D scatter plot with trajectories
+|`s.value`         |  `S2.value`                    |  2-D scatter plot with proportional symbols
+|`table.image`     |  `T.image`                     |  Heat map-like representation with colored cells
+|`table.value`     |  `T.value` or `T.cont`         |  Heat map-like representation with proportional symbols
+|`triangle.class`  |  `Tr.class`                    |  Ternary plot with a partition in classes
+|`triangle.label`  |  `Tr.label`                    |  Ternary plot with labels
+|`triangle.match`  |  `Tr.match`                    |  Ternary plot of the matching between two sets of coordinates
+|`triangle.traject`|  `Tr.match`                    |  Ternary plot with trajectories
 
 
 <br>
