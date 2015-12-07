@@ -1152,11 +1152,9 @@ adegpar()$ppoints
 The full list of available parameters is summarized in [Figure 3](#paramVSparam).
 
 <br>
-<div style="text-align:center">
 <a name="paramVSparam"></a>
 <span style="color:blue">Figure 3: Parameters that can be set with the `adegpar` function.</span>
 ![plot of chunk fig-paramVSparam](figure/fig-paramVSparam-1.png) 
-</div>
 <br>
 
 
@@ -1180,11 +1178,9 @@ functions.
 
 
 <br>
-<div style="text-align:center">
 <a name="paramVSfunction"></a>
 <span style="color:blue">Figure 4: Effect of `adeg.par` parameters in `adegraphics` functions.</span>
 ![plot of chunk fig-paramVSfunction](figure/fig-paramVSfunction-1.png) 
-</div>
 <br>
 
 ### Global assignment
