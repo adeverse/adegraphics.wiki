@@ -1,16 +1,13 @@
 ---
 title: "The `adegraphics` package"
 author: "Alice Julien-Laferrière, Aurélie Siberchicot and Stéphane Dray"
-date: '2015-12-04'
+date: '2015-12-07'
 output:
-  html_vignette:
+    md_document
+    variant: markdown_github
     number_sections: yes
     toc: yes
 bibliography: adegraphics.bib
-vignette: |
-  %\VignetteIndexEntry{The `adegraphics` package} 
-  %\VignetteEngine{knitr::rmarkdown} 
-  %\VignetteEncoding{UTF-8}
 ---
 
 <br>
@@ -184,20 +181,6 @@ The list of arguments of a function are given by the `args` function.
 ```r
 library(ade4)
 library(adegraphics)
-```
-
-```
-## 
-## Attaching package: 'adegraphics'
-## 
-## The following objects are masked from 'package:ade4':
-## 
-##     kplotsepan.coa, s.arrow, s.class, s.corcircle, s.distri,
-##     s.image, s.label, s.logo, s.match, s.traject, s.value,
-##     table.value, triangle.class
-```
-
-```r
 args(s.label)
 ```
 
@@ -1716,21 +1699,6 @@ Maps and neighbor graphs
 
 ```r
 library(Guerry)
-```
-
-```
-## Loading required package: sp
-## Loading required package: shapefiles
-## Loading required package: foreign
-## 
-## Attaching package: 'shapefiles'
-## 
-## The following objects are masked from 'package:foreign':
-## 
-##     read.dbf, write.dbf
-```
-
-```r
 library(sp)
 data(gfrance85)
 region.names <- data.frame(gfrance85)[, 5]
