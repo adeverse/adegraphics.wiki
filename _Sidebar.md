@@ -1,5 +1,5 @@
-    * [bibliography: adegraphics.bib](#bibliography-adegraphicsbib)
-  * [An overview of object classes](#an-overview-of-object-classes)
+
+  * [An overview of object classes](adegraphics#an-overview-of-object-classes)
   * [Simple graph (ADEg object)](#simple-graph-adeg-object)
     * [User functions](#user-functions)
     * [Arguments](#arguments)
