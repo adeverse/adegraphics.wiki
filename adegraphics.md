@@ -111,23 +111,23 @@ functions, their corresponding classes and a short description. The
 <span style="color:blue">Table 2: Changes in functions names between `ade4` and `adegraphics`</span>
 
 
-Function in `ade4`                            Equivalence in `adegraphics`
--------------------------------------------   ------------------------------  
-`table.cont`, `table.dist`, `table.value`     `table.value` [^1]
-`table.paint`                                 `table.image`
-`sco.boxplot`                                 `s1d.boxplot`
-`sco.class`                                   `s1d.class`
-`sco.distri`                                  `s1d.distri`
-`sco.gauss`                                   `s1d.gauss`
-`sco.label`                                   `s1d.label`
-`sco.match`                                   `s1d.match`
-`sco.quant`                                   no equivalence
-`s.chull`                                     `s.class`[^2]
-`s.kde2d`                                     `s.density`
-`s.match.class`                               superposition of `s.match` and `s.class`
-`triangle.biplot`                             `triangle.match`
-`triangle.plot`                               `triangle.label`
-`s.multinom`                                  `triangle.multinom`
+|Function in `ade4`                          |  Equivalence in `adegraphics`
+|------------------------------------------- |  ------------------------------  
+|`table.cont`, `table.dist`, `table.value`   |  `table.value` [^1]
+|`table.paint`                               |  `table.image`
+|`sco.boxplot`                               |  `s1d.boxplot`
+|`sco.class`                                 |  `s1d.class`
+|`sco.distri`                                |  `s1d.distri`
+|`sco.gauss`                                 |  `s1d.gauss`
+|`sco.label`                                 |  `s1d.label`
+|`sco.match`                                 |  `s1d.match`
+|`sco.quant`                                 |  no equivalence
+|`s.chull`                                   |  `s.class`[^2]
+|`s.kde2d`                                   |  `s.density`
+|`s.match.class`                             |  superposition of `s.match` and `s.class`
+|`triangle.biplot`                           |  `triangle.match`
+|`triangle.plot`                             |  `triangle.label`
+|`s.multinom`                                |  `triangle.multinom`
 
 
 [^1]: The `table.value` function is now generic and can handle `dist` or `table` objects as arguments.
