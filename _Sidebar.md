@@ -1,4 +1,4 @@
-
+  * [Intoduction](Home)
   * [An overview of object classes](adegraphics#an-overview-of-object-classes)
   * [Simple graph (ADEg object)](adegraphics#simple-graph-adeg-object)
     * [User functions](adegraphics#user-functions)
